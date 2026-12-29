@@ -18,7 +18,7 @@ NAME = "nika sür-mä"
 # Change this line and rebuild to publish a contact address.
 EMAIL = "agoalter@gmail.com"
 TELEGRAM = ""         # e.g. "https://t.me/username"
-INSTAGRAM = "https://www.instagram.com/nika_sur_ma/"
+INSTAGRAM = "https://www.instagram.com/p/DSNEomPjIJn/?hl=ru"
 
 
 # --------------------------------------------------------------------------
@@ -597,8 +597,16 @@ WORKS = [
 
 
 CV = [
- ("2026", '<b><a href="https://www.kunstmatrix.com/en/sikoraarts/" rel="noopener">Inaugural Exhibition for Abstract and Minimal Art 2026</a></b> — online exhibition, SikoraArts Online Gallery, Cortland, NY, 1 January — 21 February 2026',
-          '<b><a href="https://www.kunstmatrix.com/en/sikoraarts/" rel="noopener">Inaugural Exhibition for Abstract and Minimal Art 2026</a></b> — онлайн-выставка, SikoraArts Online Gallery, Кортланд, Нью-Йорк, 1 января — 21 февраля 2026'),
+ ("2027", "<b>Rodnoy Inostranny Rechi</b> — media artist, upcoming theatre performance at GES-2 House of Culture, Moscow, 26 March 2027",
+          "<b>«Родной иностранный речи»</b> — медиахудожник, предстоящий показ спектакля в Доме культуры «ГЭС-2», Москва, 26 марта 2027"),
+ ("2027", '<b><a href="https://neuraltheatre.com/" rel="noopener">Technophobia</a></b> — media artist, upcoming presentation as part of Neural Theatre: Rehearsal for the Future, Theatre of Nations and Sber',
+          '<b><a href="https://neuraltheatre.com/" rel="noopener">«Технофобия»</a></b> — медиахудожник, предстоящий показ в рамках лаборатории «Нейротеатр: репетиция будущего» Театра Наций и Сбера'),
+ ("2026", '<b><a href="https://zifergauz.ru/contest_media_artists_2026" rel="noopener">Zifergauz Digital Art Gallery</a></b> — longlisted for the 2026–2027 open call with lera liakhman, lisa rut.pase and dicrest, St. Petersburg',
+          '<b><a href="https://zifergauz.ru/contest_media_artists_2026" rel="noopener">Галерея цифрового искусства «Цифергауз»</a></b> — лонг-лист конкурса 2026–2027, совместно с lera liakhman, lisa rut.pase и dicrest, Санкт-Петербург'),
+ ("2026", '<b><a href="https://digitalrain.art/programm_26#rec3798662401" rel="noopener">Technophobia</a></b> — media artist, performance at the D/G/TAL RA/N festival, Petrikirche, St. Petersburg, 26 September 2026',
+          '<b><a href="https://digitalrain.art/programm_26#rec3798662401" rel="noopener">«Технофобия»</a></b> — медиахудожник, перформанс на фестивале D/G/TAL RA/N, Петрикирхе, Санкт-Петербург, 26 сентября 2026'),
+ ("2026", '<b><a href="https://www.kunstmatrix.com/en/sikoraarts/" rel="noopener">Inaugural Exhibition for Abstract and Minimal Art 2026</a></b> — <a href="https://art.kunstmatrix.com/en/artist/nika-sur-ma" rel="noopener">Sleepy Bird</a>, online exhibition, SikoraArts Online Gallery, Cortland, NY, 1 January — 21 February 2026',
+          '<b><a href="https://www.kunstmatrix.com/en/sikoraarts/" rel="noopener">Inaugural Exhibition for Abstract and Minimal Art 2026</a></b> — <a href="https://art.kunstmatrix.com/en/artist/nika-sur-ma" rel="noopener">Sleepy Bird</a>, онлайн-выставка, SikoraArts Online Gallery, Кортланд, Нью-Йорк, 1 января — 21 февраля 2026'),
  ("2026", "<b>City 15741</b> — winner, «City of the Future» dome projection competition, ДЕЛЬТА’n; screening at Planetarium No. 1, St. Petersburg",
           "<b>Город 15741</b> — победитель конкурса купольных проекций «Город будущего», ДЕЛЬТА’n; показ в Планетарии №1, Санкт-Петербург"),
  ("2026", "<b>The Cage of DOME</b> — Glitching Environments, group exhibition, AIR, ITMO",
@@ -842,13 +850,10 @@ def render_about():
   <div class="cols">
     <div class="portrait">
       <div class="cut reel" data-shape="2" data-colour="1" style="--tilt:-2.4deg">
-        <video autoplay muted loop playsinline preload="auto"
-               poster="{reelposter}" aria-label="{alt}">
-          <source src="{reelsrc}" type="video/mp4">
-        </video>
-        <button class="reel-play" type="button" aria-label="play"></button>
-        <a class="reel-tag" href="{instagram}" target="_blank"
-           rel="me noopener">instagram</a>
+        <a href="{instagram}" target="_blank" rel="noopener">
+          <img src="{photo}" alt="{alt} — Instagram" width="1440" height="1894" style="height:auto">
+          <span class="reel-tag">instagram</span>
+        </a>
       </div>
     </div>
     <div>
@@ -879,8 +884,7 @@ def render_about():
            rows="\n".join(rows),
            contact_lbl=t("Contact", "Контакты"),
            contact=contact_html,
-           reelposter=asset("assets/video/reel-poster.jpg"),
-           reelsrc=asset("assets/video/reel.mp4"),
+           photo=asset("assets/img/nika-DSNEomPjIJn.jpg"),
            sitejs=asset('assets/js/site.js'),
            footer=footer(""))
     write("about.html", html)
