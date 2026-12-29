@@ -597,8 +597,8 @@ WORKS = [
 
 
 CV = [
- ("2027", "<b>Rodnoy Inostranny Rechi</b> — media artist, upcoming theatre performance at GES-2 House of Culture, Moscow, 26 March 2027",
-          "<b>«Родной иностранный речи»</b> — медиахудожник, предстоящий показ спектакля в Доме культуры «ГЭС-2», Москва, 26 марта 2027"),
+ ("2027", "<b>Rodnoy Inostranny Rechi</b> — media artist. Upcoming performance at GES-2 House of Culture, Moscow, 26 March 2027. Developed in director Maxim Karnaukhov’s <a href='https://ges-2.org/russian-as-a-foreign-language-laboratory-open-call' rel='noopener'>Russian as a Foreign Language</a> laboratory, the production uses documentary theatre to explore how family speech patterns and regional accents shape identity.",
+          "<b>«Родной иностранный речи»</b> — медиахудожник. Предстоящий показ в Доме культуры «ГЭС-2», Москва, 26 марта 2027. Спектакль вырос из лаборатории <a href='https://ges-2.org/russian-as-a-foreign-language-laboratory-open-call' rel='noopener'>«Русский как иностранный»</a> режиссёра Максима Карнаухова. Средствами документального театра участники исследуют, как семейная речь и региональные акценты формируют идентичность."),
  ("2027", '<b><a href="https://neuraltheatre.com/" rel="noopener">Technophobia</a></b> — media artist, upcoming presentation as part of Neural Theatre: Rehearsal for the Future, Theatre of Nations and Sber',
           '<b><a href="https://neuraltheatre.com/" rel="noopener">«Технофобия»</a></b> — медиахудожник, предстоящий показ в рамках лаборатории «Нейротеатр: репетиция будущего» Театра Наций и Сбера'),
  ("2026", '<b><a href="https://zifergauz.ru/contest_media_artists_2026" rel="noopener">Siₓ7 [67]</a></b> — one of 15 projects longlisted from 150 submissions to the 2026–2027 “Archive of the Future” open call at Zifergauz Digital Art Gallery, St. Petersburg. In collaboration with lera liakhman, lisa rut.pase and dicrest',
